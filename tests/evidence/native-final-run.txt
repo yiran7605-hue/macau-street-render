@@ -1,0 +1,10 @@
+Skill: macau-street-render | Path A, Rhino native Render
+Rhino version: 8.0.23304.9001
+Scene: macau-render-scene.3dm
+Viewport: Perspective | camera=25.878028721179813,15.00269644999453,14.892711974322618 | direction=-0.2349173555585317,-0.7960678099285261,-0.5577543169290456 | size={Width=924, Height=801}
+Initial Sun: (False, False, 81.976270637696970, -38.963630594034598, 1.0) | Skylight: True
+2026-12-10T22:42:53.474000 final-a1-rhino-skylight.png | Sun=False, azimuth=81.9762706377, altitude=-38.9636305940, intensity=1.0
+SaveRenderWindowAs: True | PNG exists: True
+2026-12-10T22:42:59.691000 final-a2-rhino-sidelight.png | Sun=True, azimuth=135.0, altitude=42.0, intensity=0.55
+SaveRenderWindowAs: True | PNG exists: True
+Original Sun settings restored; .3dm not saved.
